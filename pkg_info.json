@@ -1,0 +1,8 @@
+{
+  "filename": "genomewidesnp5Crlmm_1.0.6.tar.gz",
+  "maintainer": "Benilton S Carvalho <bcarvalh@jhsph.edu>, Robert Scharpf <rscharpf@jhsph.edu>",
+  "package": "genomewidesnp5Crlmm",
+  "source_ver": "src/contrib/genomewidesnp5Crlmm_1.0.6.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/genomewidesnp5Crlmm_1.0.6.tar.gz",
+  "version": "1.0.6"
+}
